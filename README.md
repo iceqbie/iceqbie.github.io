@@ -165,6 +165,7 @@ _config.yml                  keeps articles/ and the npm files off the site (Pag
 3. The repo is public, so `published: false` drafts are readable on GitHub: commit only when the post is ready. Images: png/jpg/gif/webp, 3 MB at most, EXIF removed.
 4. Set `published: true`, commit and push; check the post on zenn.dev.
 5. Add the card at the top of `data/articles.json` with `"url": "https://zenn.dev/<user>/articles/<slug>"` and `"thumb": "/images/<slug>/thumb.jpg"` (or `""`). The card shows the site name and ↗.
+6. To move a post that is already on the site: build `articles/<slug>.md` from its draft (`published_at:` keeps the first date), move its thumbnail and figures to `images/<slug>/`, point the card at Zenn, and replace `blog/<slug>/index.html` with a page that forwards to Zenn (`meta refresh` and `canonical`), so old links still work. Done for `astrocamp-2026`.
 
 **Publication** — add to the top of `data/publications.json` (`year`, `title`, `journal`, `links`). Home shows the first three. No author lists — see Privacy.
 
