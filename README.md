@@ -150,6 +150,22 @@ To publish (or republish after a rewrite):
 
 Re-running the script for the same slug overwrites that post, so edit the draft in Notion rather than editing `index.html`. Older posts exported from Notion as HTML still work: pass the `.html` export with `--slug`, `--date` and `--summary` (see the script's header).
 
+### Article on Zenn
+
+Posts meant for a wider audience go on Zenn, which deploys from this repo: every push to `main` publishes `articles/*.md` to zenn.dev. The blog card links to Zenn, and each Zenn post ends with a link back to `/jp/blog/`.
+
+```text
+articles/<slug>.md           Zenn source (front matter: title, emoji, type, topics, published)
+images/<slug>/…              figures for Zenn, referenced as /images/<slug>/fig.png; also the card thumbnail
+_config.yml                  keeps articles/ and the npm files off the site (Pages runs Jekyll)
+```
+
+1. `npm install` once, then `npm run zenn:new -- --slug <slug> --emoji 🛰️ --title "…"`. Slugs are 12–50 characters: a–z, 0–9, `-`, `_`.
+2. Write, and preview with `npm run zenn` (<http://localhost:8001>; port 8000 is the site).
+3. The repo is public, so `published: false` drafts are readable on GitHub: commit only when the post is ready. Images: png/jpg/gif/webp, 3 MB at most, EXIF removed.
+4. Set `published: true`, commit and push; check the post on zenn.dev.
+5. Add the card at the top of `data/articles.json` with `"url": "https://zenn.dev/<user>/articles/<slug>"` and `"thumb": "/images/<slug>/thumb.jpg"` (or `""`). The card shows the site name and ↗.
+
 **Publication** — add to the top of `data/publications.json` (`year`, `title`, `journal`, `links`). Home shows the first three. No author lists — see Privacy.
 
 **Timeline and CV** — everything with a date (research experience, talks, awards, activities, qualifications, education, work) lives in `data/timeline.json`; order in the file doesn't matter, every view sorts newest first. The profile timeline shows `research` and `other`; the profile's CV section and the CV pages show `career`; the CV pages and PDFs show everything, by `type`.

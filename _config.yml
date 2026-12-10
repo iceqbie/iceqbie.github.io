@@ -1,0 +1,10 @@
+# GitHub Pages runs Jekyll on this repo. The site itself is plain HTML;
+# this file only keeps the Zenn sources (synced to zenn.dev) off the site,
+# so a Zenn article is not also published here as a second page.
+# images/ is not excluded: Zenn and the blog cards share those files.
+exclude:
+  - articles/
+  - books/
+  - node_modules/
+  - package.json
+  - package-lock.json

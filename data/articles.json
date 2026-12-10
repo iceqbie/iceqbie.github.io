@@ -1,5 +1,21 @@
 [
     {
+        "slug": "space-cybersecurity-flatsat-2026",
+        "date": "2026-12-10",
+        "lang": "ja",
+        "title": {
+            "en": "Space cybersecurity hands-on workshop report | FlatSat-Workshop",
+            "ja": "宇宙サイバーセキュリティ講習会 参加レポート｜FlatSat-Workshop"
+        },
+        "summary": {
+            "en": "A security beginner's report from Japan's first hands-on space cybersecurity workshop, attacking and defending a FlatSat.",
+            "ja": "日本初の宇宙サイバーセキュリティ ハンズオン講習会に, セキュリティ初心者として参加したレポートです."
+        },
+        "tags": ["宇宙セキュリティ", "FlatSat", "イベントレポート", "ハンズオン", "振り返り"],
+        "url": "https://zenn.dev/iceqbie/articles/space-cybersecurity-flatsat-2026",
+        "thumb": "/images/space-cybersecurity-flatsat-2026/thumb.jpg"
+    },
+    {
         "slug": "astrocamp-2026",
         "date": "2026-10-03",
         "updated": "2026-10-18",

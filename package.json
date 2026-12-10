@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "zenn": "zenn preview --port 8001",
+    "zenn:new": "zenn new:article --type idea"
+  },
+  "devDependencies": {
+    "zenn-cli": "^0.5.15"
+  }
+}
