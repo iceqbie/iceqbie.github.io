@@ -7,7 +7,7 @@ Portfolio of (ice)^3. Plain HTML/CSS/JS, no build step, served by GitHub Pages f
 | Path | What it is |
 | --- | --- |
 | `/`, `/jp/` | Home (English / Japanese): intro with the panda icon → recent posts and projects (cards, newest first by year) → recent research activities → Unsplash photos |
-| `/research/`, `/jp/research/` | Interests, publications, talks and awards, earlier research |
+| `/research/`, `/jp/research/` | Current topic in one line under the title, then interests, publications, talks and awards, earlier research |
 | `/about/`, `/jp/about/` | Short profile: intro, affiliation and field, activities outside research, interests, likes |
 | `/projects/`, `/jp/projects/` | Project cards with a tag filter |
 | `/projects/<slug>/` | Each standalone HTML project |
