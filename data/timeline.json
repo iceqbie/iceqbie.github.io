@@ -1,5 +1,20 @@
 [
     {
+        "start": "2026-11",
+        "end": "",
+        "kind": "research",
+        "type": "award",
+        "title": {
+            "en": "Student Presentation Award (Aurora Medal), SGEPSS Fall Meeting 2026",
+            "ja": "学生発表賞（オーロラメダル）（SGEPSS 第160回講演会 2026）"
+        },
+        "detail": {
+            "en": "Talk: Operator-Level Validation of Machine-Learned Closures for Collisionless Plasmas",
+            "ja": "口頭発表：Operator-Level Validation of Machine-Learned Closures for Collisionless Plasmas"
+        },
+        "url": "https://www.sgepss.org/awards/auroramedal.html"
+    },
+    {
         "start": "2026",
         "end": "",
         "kind": "research",

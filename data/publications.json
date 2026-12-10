@@ -1,5 +1,13 @@
 [
     {
+        "year": "2026",
+        "title": "Linear Response of Machine Learning Closures for Vlasov-Poisson System",
+        "journal": "arXiv preprint (submitted)",
+        "links": [
+            { "label": "arXiv", "url": "https://arxiv.org/abs/2612.10733" }
+        ]
+    },
+    {
         "year": "2025",
         "title": "On the Statistical Convergence of N-Body Simulations of the Solar System",
         "journal": "The Open Journal of Astrophysics",
