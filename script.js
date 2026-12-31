@@ -165,6 +165,7 @@
         const written = item.lang && item.lang !== LANG ? TEXT.written[item.lang] : "";
         // A post kept on another site (e.g. Zenn) names that site and gets ↗.
         const host = isExternal(item.url) ? new URL(item.url).hostname.replace(/^www\./, "") : "";
+        const site = { "zenn.dev": "zenn", "note.com": "note" }[host] || host;
         const thumb = item.thumb
             ? `<img class="card-thumb" src="${escapeHtml(item.thumb)}" alt="" loading="lazy">`
             : `<div class="card-thumb card-thumb-placeholder" aria-hidden="true"><span>${title.charAt(0)}</span></div>`;
@@ -176,7 +177,7 @@
                     ${showKind || written || host ? `<p class="card-meta">
                         ${showKind ? `<span class="badge">${escapeHtml(TEXT.kind[list])}</span>` : ""}
                         ${written ? `<span class="badge" lang="${escapeHtml(item.lang)}">${escapeHtml(written)}</span>` : ""}
-                        ${host ? `<span class="badge" lang="en">${escapeHtml(host)}</span>` : ""}
+                        ${host ? `<span class="badge" lang="en">${escapeHtml(site)}</span>` : ""}
                     </p>` : ""}
                     <h${LEVEL} class="card-title" lang="${escapeHtml(titleLang)}">
                         <a class="card-link" href="${escapeHtml(item.url)}"${linkAttrs(item.url)}>${title}${host ? " ↗" : ""}</a>
