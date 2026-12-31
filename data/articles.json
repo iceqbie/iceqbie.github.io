@@ -1,5 +1,21 @@
 [
     {
+        "slug": "note-2026-review",
+        "date": "2026-12-31",
+        "lang": "ja",
+        "title": {
+            "en": "Looking back on 2026, and my goals for 2027",
+            "ja": "2026振り返り&2027の抱負"
+        },
+        "summary": {
+            "en": "What I managed, missed and learned in 2026, and my aim for 2027: talk to many people, make many mistakes and keep improving.",
+            "ja": "2026年にできたこと・できなかったこと・学んだことと, たくさん人に話して, たくさん間違えたい2027年の抱負についての記録です."
+        },
+        "tags": ["振り返り", "抱負"],
+        "url": "https://note.com/skice3/n/n2cb301227d16",
+        "thumb": "/images/note-2026-review/thumb.jpg"
+    },
+    {
         "slug": "space-cybersecurity-flatsat-2026",
         "date": "2026-12-10",
         "lang": "ja",
