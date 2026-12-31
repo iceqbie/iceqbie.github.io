@@ -167,6 +167,8 @@ _config.yml                  keeps articles/ and the npm files off the site (Pag
 5. Add the card at the top of `data/articles.json` with `"url": "https://zenn.dev/<user>/articles/<slug>"` and `"thumb": "/images/<slug>/thumb.jpg"` (or `""`). The card shows the site name and ↗.
 6. To move a post that is already on the site: build `articles/<slug>.md` from its draft (`published_at:` keeps the first date), move its thumbnail and figures to `images/<slug>/`, point the card at Zenn, and replace `blog/<slug>/index.html` with a page that forwards to Zenn (`meta refresh` and `canonical`), so old links still work. Done for `astrocamp-2026`.
 
+**Year-end posts (振り返り・抱負, on note.com)** — their card thumbnails are one series, at `images/note-<slug>/thumb.jpg`: 1200×675, flat Light Gray ground, the year on the left (Inter 600, Charcoal; `2025 → 26` on two lines for a review plus next year's goals), ice cubes on the right (top Pale Ice, left Ice Blue, right Mid Ice, thin white edges). Each new post adds one cube: the 2025 review has four, so the next has five. No photo, shadow or gradient.
+
 **Publication** — add to the top of `data/publications.json` (`year`, `title`, `journal`, `links`). Home shows the first three. No author lists — see Privacy.
 
 **Timeline and CV** — everything with a date (research experience, talks, awards, activities, qualifications, education, work) lives in `data/timeline.json`; order in the file doesn't matter, every view sorts newest first. The profile timeline shows `research` and `other`; the profile's CV section and the CV pages show `career`; the CV pages and PDFs show everything, by `type`.
